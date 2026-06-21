@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v5.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v5.0": {
+      "Lesson11_12_Exception_Abstract/1.0.0": {
+        "runtime": {
+          "Lesson11_12_Exception_Abstract.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Lesson11_12_Exception_Abstract/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,15 @@
+C:\Users\USER\Desktop\c#\Lesson11_12_Exception_Abstract\Lesson11_12_Exception_Abstract\bin\Debug\net5.0\Lesson11_12_Exception_Abstract.exe
+C:\Users\USER\Desktop\c#\Lesson11_12_Exception_Abstract\Lesson11_12_Exception_Abstract\bin\Debug\net5.0\Lesson11_12_Exception_Abstract.deps.json
+C:\Users\USER\Desktop\c#\Lesson11_12_Exception_Abstract\Lesson11_12_Exception_Abstract\bin\Debug\net5.0\Lesson11_12_Exception_Abstract.runtimeconfig.json
+C:\Users\USER\Desktop\c#\Lesson11_12_Exception_Abstract\Lesson11_12_Exception_Abstract\bin\Debug\net5.0\Lesson11_12_Exception_Abstract.runtimeconfig.dev.json
+C:\Users\USER\Desktop\c#\Lesson11_12_Exception_Abstract\Lesson11_12_Exception_Abstract\bin\Debug\net5.0\Lesson11_12_Exception_Abstract.dll
+C:\Users\USER\Desktop\c#\Lesson11_12_Exception_Abstract\Lesson11_12_Exception_Abstract\bin\Debug\net5.0\Lesson11_12_Exception_Abstract.pdb
+C:\Users\USER\Desktop\c#\Lesson11_12_Exception_Abstract\Lesson11_12_Exception_Abstract\obj\Debug\net5.0\Lesson11_12_Exception_Abstract.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\c#\Lesson11_12_Exception_Abstract\Lesson11_12_Exception_Abstract\obj\Debug\net5.0\Lesson11_12_Exception_Abstract.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\c#\Lesson11_12_Exception_Abstract\Lesson11_12_Exception_Abstract\obj\Debug\net5.0\Lesson11_12_Exception_Abstract.AssemblyInfo.cs
+C:\Users\USER\Desktop\c#\Lesson11_12_Exception_Abstract\Lesson11_12_Exception_Abstract\obj\Debug\net5.0\Lesson11_12_Exception_Abstract.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\c#\Lesson11_12_Exception_Abstract\Lesson11_12_Exception_Abstract\obj\Debug\net5.0\Lesson11_12_Exception_Abstract.dll
+C:\Users\USER\Desktop\c#\Lesson11_12_Exception_Abstract\Lesson11_12_Exception_Abstract\obj\Debug\net5.0\refint\Lesson11_12_Exception_Abstract.dll
+C:\Users\USER\Desktop\c#\Lesson11_12_Exception_Abstract\Lesson11_12_Exception_Abstract\obj\Debug\net5.0\Lesson11_12_Exception_Abstract.pdb
+C:\Users\USER\Desktop\c#\Lesson11_12_Exception_Abstract\Lesson11_12_Exception_Abstract\obj\Debug\net5.0\Lesson11_12_Exception_Abstract.genruntimeconfig.cache
+C:\Users\USER\Desktop\c#\Lesson11_12_Exception_Abstract\Lesson11_12_Exception_Abstract\obj\Debug\net5.0\ref\Lesson11_12_Exception_Abstract.dll
